@@ -2,6 +2,11 @@
 
 **Mar OS 11.5** is a native Android home-screen launcher (`android.intent.category.HOME`) featuring an original translucent glass aesthetic inspired by iOS, custom generated wallpapers, live device telemetry widgets, and seven interactive built-in apps.
 
+## Download
+
+- **[Download Mar-OS-11.5.apk (2.4 MB)](https://github.com/marocsaudi7718-lang/Rayan/raw/refs/tags/v11.5/releases/Mar-OS-11.5.apk)** — R8-minified, aligned, and signed with the Android debug key for sideloading (Android 8.0+ / API 26+).
+- SHA-256: `33059f6e7bdada8a71a886fe249b924575f23b9c707b0fdd69d6e4bf0e1f5672`
+
 ## Highlights
 
 - **Real Android Home Launcher**: Set Mar OS 11.5 as your default home screen from **Settings → Set as Default Launcher** (supports Android 10+ `RoleManager.ROLE_HOME` and Home Settings fallback). Enumerates installed apps on Android 11+ with automatic package add/remove updates.
